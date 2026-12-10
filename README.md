@@ -45,7 +45,7 @@
 - **不包含**：阶段存档和检查点 `.blend`、原工程的生成与检查脚本。
 - **许可证**：
   - 源代码（`prototype/`）用 [MIT](LICENSE)。
-  - 教程文字、图片和 Blender 文件用 [CC BY 4.0](LICENSE-CONTENT.md)，转载和改编请署名 syjiaaaan 并附仓库地址。
+  - 教程文字、图片和 Blender 文件用 [CC BY-NC 4.0](LICENSE-CONTENT.md)：非商业使用免费，署名 syjiaaaan 并附仓库地址即可；**商业使用须先联系作者取得付费授权**（联系方式见 [LICENSE-CONTENT.md](LICENSE-CONTENT.md#商业使用须先取得付费授权)）。
   - 26 张参考图不适用以上许可，见 [ASSETS_AND_LICENSES.md](ASSETS_AND_LICENSES.md)。
 
 ## 工程环境

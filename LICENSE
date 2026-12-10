@@ -24,6 +24,7 @@ SOFTWARE.
 
 This MIT License applies only to the source code in `prototype/` (`*.py` and
 `*.json`). Documentation, images and Blender files are licensed under
-CC BY 4.0, and the reference images in `references/` (also packed inside the
+CC BY-NC 4.0 (commercial use requires a paid license from the author),
+and the reference images in `references/` (also packed inside the
 .blend files) are third-party material that this repository does not license.
 See LICENSE-CONTENT.md and ASSETS_AND_LICENSES.md.
